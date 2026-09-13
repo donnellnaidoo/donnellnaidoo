@@ -1,60 +1,51 @@
-# 👋 Hello! I'm Donnell Naidoo
+# Donnell Naidoo
 
-Welcome to my GitHub profile! I'm a passionate web developer and a student at the University of Johannesburg, pursuing a degree in Information Technology. I have a keen interest in front-end development, React, and mobile app development.
+**Entrepreneur · Technologist · Creator** — based in Johannesburg, South Africa
 
-## 🔧 Technologies & Tools
+I build things — software, small businesses, and the infrastructure that lets both survive contact with reality. I run **TechXplo** for the engineering work, [STURVY](https://www.sturvy.co.za) for the operational work, and **Proof of Potential** for the work that matters to people who aren't in the room yet.
 
-- **Languages:** 
-  - JavaScript
-  - HTML
-  - CSS
-  - SQL (if applicable)
-  
-- **Frameworks & Libraries:** 
-  - React
-  - React Native
-  - Node.js
-  - Express.js
-  
-- **Databases:** 
-  - Firebase
-  - MongoDB
-  
-- **Tools:** 
-  - Git
-  - GitHub
-  - Vercel
-  - Render
-  
-- **Design:** 
-  - CSS
-  - Styled-components
-  - Material-UI
-  - Figma (if applicable)
+Everything I ship — projects, writing, ventures, ideas — lives in one place: **[donnellnaidoo.co.za](https://www.donnellnaidoo.co.za)**, a living archive rather than a static portfolio.
 
-## 🌱 Current Projects
+---
 
-- **[The Creative Misfits](https://thecreativemisfits.co.za/)**: A web platform showcasing creative talents and providing resources for growth.
-- **OneSA**: A mobile app designed to promote transparency in government spending in South Africa, built with React Native and Firebase.
-- **TechXplo**: An initiative focused on youth development and mentoring in tech.
+## What I'm building
 
+| Venture | Focus | |
+|---|---|---|
+| **TechXplo** | Software, engineering & digital infrastructure | Parent studio for client systems, internal products, and research prototypes |
+| **STURVY** | Sneaker care, cleaning & restoration studio (Benoni) | [sturvy.co.za](https://www.sturvy.co.za) |
+| **Proof of Potential** | Turning ability into evidence for young people without a route in | Prospects, EDU_AID and related tooling |
 
-## 🌟 Certifications
+## Featured projects
 
-- **Enterprise and Design Thinking Practitioner** - IBM
-- **Z Xplore - Concepts** - IBM
-- **Introduction to Data Science** - Cisco
-- **UI / UX Design** - Great Learning
-- **AI in the 4IR** - University of Johannesburg
+- **[Prospects](https://github.com/donnellnaidoo/prospects)** — a platform giving young football talent a verifiable, portable record of ability. Next.js + NestJS + Supabase.
+- **[Sentinel360](https://github.com/donnellnaidoo/Sentinel360)** — a surveillance & incident-management platform: web dashboard, mobile app, API, and a CCTV AI detection pipeline. Turborepo monorepo on Next.js, Hono, tRPC and Supabase.
+- **[GradeFlow AI](https://github.com/donnellnaidoo/gradeflow-ai)** — AI-powered grading for coding assignments and bootcamp practicals, with rubric marking, Playwright-driven browser testing, and plagiarism detection.
+- **[STURVY](https://github.com/donnellnaidoo/sturvy)** — monorepo for the sneaker studio's storefront, admin dashboard and shared order-management schema.
+- **[Donnell's Archive](https://www.donnellnaidoo.co.za)** — this profile's home base: a TanStack Start + Payload CMS site recording ventures, projects, writing and ideas as they happen.
 
-## 🤝 Let's Connect!
+## Technologies & tools
 
-- [LinkedIn](https://www.linkedin.com/in/donnellnaidoo/)
-- [Email](mailto:donnell@techxplo.co.za)
+**Languages** — TypeScript, JavaScript, Python, SQL
 
-Feel free to explore my repositories and reach out if you'd like to collaborate or just want to chat about tech! 🚀
+**Frontend** — React, Next.js, TanStack Start/Router, Tailwind CSS, shadcn/ui
 
-## 📜 GitHub Stats
+**Backend** — Node.js, NestJS, Hono, tRPC, Express
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=donnellnaidoo&show_icons=true&hide_title=true&count_private=true&theme=radical)
+**Data & infra** — PostgreSQL, Supabase, Drizzle ORM, Payload CMS, Docker, Azure, Vercel
 
+**Practices** — Turborepo monorepos, CI/CD pipelines, AI-assisted engineering workflows
+
+## Belief
+
+Infrastructure over features. Evidence over credentials. Systems over sparks.
+
+## Let's connect
+
+- 🌐 [donnellnaidoo.co.za](https://www.donnellnaidoo.co.za) — the archive
+- 💼 [LinkedIn](https://www.linkedin.com/in/donnellnaidoo/)
+- ✉️ [Email](mailto:donnellnaidoo6@gmail.com)
+
+## GitHub stats
+
+![Donnell's GitHub Stats](https://github-readme-stats.vercel.app/api?username=donnellnaidoo&show_icons=true&hide_title=true&count_private=true&theme=radical)
