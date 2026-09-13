@@ -2,7 +2,7 @@
 
 **Entrepreneur · Technologist · Creator** — based in Johannesburg, South Africa
 
-I build things — software, small businesses, and the infrastructure that lets both survive contact with reality. I run **TechXplo** for the engineering work, [STURVY](https://www.sturvy.co.za) for the operational work, and **Proof of Potential** for the work that matters to people who aren't in the room yet.
+I build things — software, small businesses, and the infrastructure that lets both survive contact with reality.
 
 Everything I ship — projects, writing, ventures, ideas — lives in one place: **[donnellnaidoo.co.za](https://www.donnellnaidoo.co.za)**, a living archive rather than a static portfolio.
 
