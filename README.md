@@ -2,7 +2,7 @@
 
 **Entrepreneur · Technologist · Creator** — based in Johannesburg, South Africa
 
-I build things — software, small businesses, and the infrastructure that lets both survive contact with reality.
+I build things - software, small businesses, and the infrastructure that lets both survive contact with reality.
 
 Everything I ship — projects, writing, ventures, ideas — lives in one place: **[donnellnaidoo.co.za](https://www.donnellnaidoo.co.za)**, a living archive rather than a static portfolio.
 
