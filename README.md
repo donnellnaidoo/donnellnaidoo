@@ -4,6 +4,8 @@
 
 I build things - software, small businesses, and the infrastructure that lets both survive contact with reality.
 
+Co-founder of **[TechXplo](https://www.techxplo.co.za)**, founder of **Proof of Potential** and **[STURVY](https://www.sturvy.co.za)**. University of Johannesburg Business Information Technology graduate (cum laude), Software Development Tutor at UJ, and member of the 2026 [South African Presidential AI Student Cohort](https://news.uj.ac.za/news/two-uj-students-and-dean-join-presidential-ai-delegation-to-silicon-valley/) to Silicon Valley.
+
 Everything I ship — projects, writing, ventures, ideas — lives in one place: **[donnellnaidoo.co.za](https://www.donnellnaidoo.co.za)**, a living archive rather than a static portfolio.
 
 ---
@@ -43,6 +45,7 @@ Infrastructure over features. Evidence over credentials. Systems over sparks.
 ## Let's connect
 
 - 🌐 [donnellnaidoo.co.za](https://www.donnellnaidoo.co.za) — the archive
+- 📄 [Biography](https://www.donnellnaidoo.co.za/about) · [Press & media kit](https://www.donnellnaidoo.co.za/press)
 - 💼 [LinkedIn](https://www.linkedin.com/in/donnellnaidoo/)
 - ✉️ [Email](mailto:donnellnaidoo6@gmail.com)
 
